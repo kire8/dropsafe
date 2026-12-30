@@ -1,0 +1,12 @@
+{
+    "name": "dropsafe",
+    "license": "MIT",
+    "type": "module",
+    "scripts": {
+        "start": "node server.js",
+        "test": "node --test test/*.test.js"
+    },
+    "dependencies": {
+        "express": "^5.3.0"
+    }
+}

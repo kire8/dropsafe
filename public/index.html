@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DropSafe</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="script.js"></script>
+</head>
+
+<body>
+    <main>
+        <h1>DropSafe</h1>
+        <p>Files are encrypted in your browser before upload.</p>
+        <section id="send">
+            <input id="file" type="file">
+            <select id="expire">
+                <option value="1">Expires in 1 hour</option>
+                <option value="24" selected>Expires in 1 day</option>
+                <option value="168">Expires in 7 days</option>
+            </select>
+            <button id="upload">Upload</button>
+            <input id="link" class="d-n" readonly>
+            <button id="copy" class="d-n">Copy</button>
+        </section>
+
+        <section id="receive" class="d-n">
+            <p id="name"></p>
+            <button id="download">Download</button>
+        </section>
+
+        <progress id="progress" value="0" max="100"></progress>
+        <p id="status"></p>
+    </main>
+</body>
+
+</html>
